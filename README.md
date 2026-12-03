@@ -8,11 +8,15 @@ Rotary, Rotaract ve Interact işlerinde marka kurallarına uygun üretim için C
 ```bash
 git clone https://github.com/alidesidero90/rotary-marka.git rotary-marka
 mkdir -p ~/.claude/skills
-cp -R rotary-marka/rotary-marka ~/.claude/skills/
+cp -R rotary-marka/rotary-marka rotary-marka/rotary-denetim ~/.claude/skills/
 ```
 Yeni oturumda `/rotary-marka` yazın ya da doğrudan bir Rotary gönderisi isteyin.
 
 Skill kullanmayanlar [rehberi](rotary-marka/references/DESIGN.md) doğrudan okuyabilir.
+
+## Site denetimi (rotary-denetim)
+Bir kulüp sitesinin marka uyumunu yüzde olarak raporlar ve değişiklik önerir: `/rotary-denetim https://kulubunuz.org`
+`rotary-marka` ile birlikte kurulmalıdır; ölçüm için `python3` ve `curl` gerekir. Puan ve ağırlıklar gayriresmidir.
 
 ## Katkı
 Eksik ya da eskimiş bilgi için issue açın.
