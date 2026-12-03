@@ -1,0 +1,18 @@
+# rotary-marka
+
+Rotary, Rotaract ve Interact işlerinde marka kurallarına uygun üretim için Claude skill'i (Türkçe).
+
+> **Gayriresmidir.** Rotary International'ın yayını değildir, onaylanmamıştır. Rotary Brand Center'ın 03.12.2026 (2026-27 dönemi) tarihli özetidir; bağlayıcı kaynak https://brandcenter.rotary.org adresidir. "Rotary" ve ilgili işaretler Rotary International'ın tescilli markalarıdır. Depoda logo dosyası yoktur.
+
+## Kurulum (Claude Code)
+```bash
+git clone https://github.com/alidesidero90/rotary-marka.git rotary-marka
+mkdir -p ~/.claude/skills
+cp -R rotary-marka/rotary-marka ~/.claude/skills/
+```
+Yeni oturumda `/rotary-marka` yazın ya da doğrudan bir Rotary gönderisi isteyin.
+
+Skill kullanmayanlar [rehberi](rotary-marka/references/DESIGN.md) doğrudan okuyabilir.
+
+## Katkı
+Eksik ya da eskimiş bilgi için issue açın.
